@@ -1,0 +1,8 @@
+#hi{
+    background: linear-gradient(to right bottom,lightskyblue,orange);
+    height: 200px;
+    width: 200 px;
+    background: radial-gradient(mediumspringgreen,yellow);
+    background: conic-gradient(red,yellow,blue,violet);
+
+}
