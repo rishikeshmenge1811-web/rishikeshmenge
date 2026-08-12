@@ -83,6 +83,7 @@ html, body{
     justify-content: center ;
     gap: 30px;
 }
+
     #third{
         min-height: 100vh;
         background-color: #f8f6f6;
